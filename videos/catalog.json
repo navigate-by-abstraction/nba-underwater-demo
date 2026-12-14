@@ -1,0 +1,25 @@
+{
+ "tiers": {
+  "lo": "video/mp4; codecs=\"avc1.640033\""
+ },
+ "videos": [
+  {
+   "id": "uw_liner_tunnel3",
+   "en": "Underwater ROV: tight stone tunnels beside a liner wreck",
+   "zh": "水下机器人：沉船客轮旁，钻窄石洞",
+   "en_sub": "Past a sunken plane and along a real liner wreck (the MS Mediterranean Sky, scanned where it lies), then through tight stone tunnels: rock within 0.7 m on both sides and about 0.7 m overhead, a new roof stone every 2 m. About 70% of the route is under rock, with corals and schools of small fish inside. The ROV's lamp lights the rock close by. Built from free photogrammetry scans. Played at 2x speed. Credits: MS Mediterranean Sky by Arqueomodel3D (CC BY); seashells by Shaun whoriskey (CC BY); plane by remillc; rocks and corals: Megascans.",
+   "zh_sub": "经过一架沉没的飞机，沿着一艘真实沉船（MS Mediterranean Sky，按原地扫描）走，然后钻进窄石洞：两边石头离路线只有约 0.7 m，头顶约 0.7 m 就是石头，每 2 m 换一块顶石。约 70% 的路程在石头底下，洞里有珊瑚和成群的小鱼。机器人自带的灯照亮身边的石头。场景全部用免费的实景扫描模型搭成。2 倍速播放。署名：客轮 Arqueomodel3D（CC BY）；贝壳 Shaun whoriskey（CC BY）；飞机 remillc；石头和珊瑚 Megascans。",
+   "en_short": "ROV · liner + tight stone tunnels",
+   "zh_short": "水下 · 客轮 + 窄石洞"
+  },
+  {
+   "id": "uw_reef_tunnel3",
+   "en": "Underwater ROV: inside a schooner wreck, then tight stone tunnels",
+   "zh": "水下机器人：钻进木帆船残骸，再钻窄石洞",
+   "en_sub": "Inside the hull of a real schooner wreck (the Robert Gaskin, scanned), between its ribs and planks, then into tight stone tunnels: rock within 0.7-0.8 m on both sides and about 0.7 m overhead, with corals and schools of small fish inside. The ROV's lamp lights the rock close by. Built from free photogrammetry scans. First 2 minutes of the run, played at 2x speed. Credits: Robert Gaskin wreck by remillc; seashells by Shaun whoriskey (CC BY); rocks and corals: Megascans.",
+   "zh_sub": "先钻进一艘真实木帆船残骸（Robert Gaskin，实景扫描）的船壳里，在船肋骨和船板之间穿行，再钻进窄石洞：两边石头离路线 0.7–0.8 m，头顶约 0.7 m 就是石头，洞里有珊瑚和成群的小鱼。机器人自带的灯照亮身边的石头。场景全部用免费的实景扫描模型搭成。这里放的是全程的前 2 分钟，2 倍速播放。署名：帆船 remillc；贝壳 Shaun whoriskey（CC BY）；石头和珊瑚 Megascans。",
+   "en_short": "ROV · inside schooner + tight tunnels",
+   "zh_short": "水下 · 帆船船舱 + 窄石洞"
+  }
+ ]
+}

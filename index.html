@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>3D Underwater Robot Navigation · 360° videos</title>
+  <link rel="stylesheet" href="static/view360.css?v=1">
+  <script type="importmap">
+    { "imports": { "three": "./static/vendor/three.module.min.js" } }
+  </script>
+</head>
+<body>
+  <canvas id="v360" aria-label="360 degree video"></canvas>
+  <header class="v360-top">
+    <div class="v360-titles">
+      <h1 id="v360-title"></h1>
+      <p id="v360-sub"></p>
+    </div>
+    <nav id="v360-list" class="v360-list"></nav>
+  </header>
+  <div id="v360-status" class="v360-status"></div>
+  <footer class="v360-bottom">
+    <button id="v360-play" type="button"></button>
+    <input id="v360-bar" type="range" min="0" max="1000" value="0" aria-label="time">
+    <button id="v360-front" type="button"></button>
+    <button id="v360-tier" type="button"></button>
+    <span id="v360-hint" class="v360-hint"></span>
+  </footer>
+  <script type="module">
+    import { start } from './static/view360.js?v=2';
+    start().catch((e) => { document.getElementById('v360-status').textContent = String(e); });
+  </script>
+</body>
+</html>
